@@ -97,3 +97,15 @@ the portable JSON format and compatibility rules.
 
 MilkSummer is licensed under the MIT License. See [LICENSE](LICENSE) for the
 full text.
+
+## Project map
+
+| Path | Purpose |
+|---|---|
+| `app/` | Project directory |
+| `docs/` | Documentation |
+| `gradle/` | Project directory |
+| `openspec/` | Project directory |
+| `build.gradle.kts` | Gradle project configuration |
+| `gradle.properties` | Project file |
+| `settings.gradle.kts` | Project file |
